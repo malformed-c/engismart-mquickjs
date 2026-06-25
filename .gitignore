@@ -1,0 +1,7 @@
+*.d
+*.o
+*.host.d
+*.host.o
+example
+example_stdlib
+mqjs_stdlib

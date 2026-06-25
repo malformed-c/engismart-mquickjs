@@ -270,7 +270,9 @@ static uint8_t *load_file(const char *filename, int *plen)
     return buf;
 }
 
-int main(int argc, const char **argv)
+/* Renamed from main(): this TU is linked for its C-function table + js_stdlib;
+ * this entry point is unused on ESP-IDF and gets pruned by --gc-sections. */
+int mqjs_example_main(int argc, const char **argv)
 {
     size_t mem_size;
     int buf_len;
